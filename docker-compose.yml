@@ -1,0 +1,14 @@
+# Optional. The default local API uses embedded PGlite and does not need Docker.
+services:
+  postgres:
+    image: postgres:16-alpine
+    environment:
+      POSTGRES_USER: yorisou
+      POSTGRES_PASSWORD: yorisou
+      POSTGRES_DB: yorisou
+    ports:
+      - "5432:5432"
+    volumes:
+      - yorisou_pg:/var/lib/postgresql/data
+volumes:
+  yorisou_pg:
