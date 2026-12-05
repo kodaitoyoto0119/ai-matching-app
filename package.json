@@ -1,0 +1,21 @@
+{
+  "name": "yorisou",
+  "private": true,
+  "description": "AI-mediated dating/matching app (MVP)",
+  "workspaces": [
+    "apps/api",
+    "apps/mobile",
+    "packages/shared"
+  ],
+  "scripts": {
+    "dev": "npm run dev -w @yorisou/api",
+    "dev:mobile": "npm run start -w mobile",
+    "seed": "npm run seed -w @yorisou/api",
+    "test": "npm run test -w @yorisou/shared && npm run test -w @yorisou/api",
+    "typecheck": "npm run typecheck -w @yorisou/shared && npm run typecheck -w @yorisou/api && npm run typecheck -w mobile",
+    "lint": "npm run lint -w @yorisou/shared && npm run lint -w @yorisou/api && npm run lint -w mobile"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
