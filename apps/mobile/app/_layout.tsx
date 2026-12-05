@@ -24,7 +24,6 @@ export default function RootLayout() {
       >
         <Stack.Screen name="(tabs)" options={{ headerShown: false }} />
         <Stack.Screen name="verify" options={{ title: "年齢確認（準備中）" }} />
-        <Stack.Screen name="meeting" options={{ title: "約束の確認" }} />
       </Stack>
     </ThemeProvider>
   );

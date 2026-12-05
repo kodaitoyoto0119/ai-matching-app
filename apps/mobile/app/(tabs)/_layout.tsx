@@ -56,6 +56,13 @@ export default function TabLayout() {
         }}
       />
       <Tabs.Screen
+        name="meeting"
+        options={{
+          title: "約束の確認",
+          href: null,
+        }}
+      />
+      <Tabs.Screen
         name="me"
         options={{
           title: "マイページ",

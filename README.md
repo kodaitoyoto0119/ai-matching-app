@@ -4,6 +4,13 @@
 
 **English:** Prototype of an AI-mediated dating app for iPhone (Expo) + TypeScript API. Each user has a personal agent (tone presets), builds a profile by chat or pasted summary, gets 3 daily candidates, then date/time and restaurant suggestions. Meetings are never confirmed without explicit user approval. Default AI is a mock; optional [xAI Grok](https://api.x.ai/v1) via `XAI_API_KEY`.
 
+<p>
+  <img src="docs/images/home.png" width="220" alt="今日の3人" />
+  <img src="docs/images/meeting.png" width="220" alt="約束の確認" />
+  <img src="docs/images/chat.png" width="220" alt="プロフィール対話" />
+  <img src="docs/images/mypage.png" width="220" alt="マイページ" />
+</p>
+
 > 料金（男性 月額およそ 3,980 円、女性無料）と本格的な年齢確認は未実装です。日本の出会い系サイト規制法の整理は [docs/LEGAL.md](docs/LEGAL.md) を見てください。
 
 ## できること（MVP）

@@ -83,7 +83,7 @@ export default function MeetingScreen() {
 
 const styles = StyleSheet.create({
   screen: { flex: 1, backgroundColor: colors.bg },
-  content: { padding: 20, gap: 10, paddingBottom: 40 },
+  content: { padding: 20, gap: 10, paddingBottom: 88 },
   title: { fontSize: 22, fontWeight: "700", color: colors.ink },
   lead: { color: colors.muted, lineHeight: 22 },
   sub: { marginTop: 8, fontWeight: "700", color: colors.ink },
